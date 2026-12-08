@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Announcements - Community Notice Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Community Notice Portal</h1>
+    <nav>
+      <a href="index.html" >Home</a>
+      <a href="announcements.html" class="active">Announcements</a>
+      <a href="resources.html" >Resources</a>
+      <a href="feedback.html" >Feedback</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Announcements</h2>
+    <label for="ann-search">Search announcements</label>
+    <input id="ann-search" type="search" placeholder="Type to filter...">
+    <div id="announcement-list" class="grid"></div>
+  </main>
+  <footer>Build: <span id="build-id">unknown</span> &middot; <span id="build-time"></span></footer>
+  <script src="version.js"></script>
+  <script src="app.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", initAnnouncements);</script>
+</body>
+</html>

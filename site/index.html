@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - Community Notice Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Community Notice Portal</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="announcements.html" >Announcements</a>
+      <a href="resources.html" >Resources</a>
+      <a href="feedback.html" >Feedback</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h2>Welcome</h2>
+      <p>This portal is where our organisation publishes <strong>announcements</strong>, shares <strong>resources</strong> and collects <strong>feedback</strong> from members. It is hosted on AWS and updated automatically through a CI/CD pipeline.</p>
+    </section>
+    <div class="grid">
+      <div class="card"><h3>Latest announcement</h3><p id="latest-announcement">Loading...</p><a href="announcements.html">All announcements</a></div>
+      <div class="card"><h3>Resources</h3><p>Forms, guides and policy documents.</p><a href="resources.html">Browse resources</a></div>
+      <div class="card"><h3>Feedback</h3><p>Tell us what we can improve.</p><a href="feedback.html">Send feedback</a></div>
+    </div>
+  </main>
+  <footer>Build: <span id="build-id">unknown</span> &middot; <span id="build-time"></span></footer>
+  <script src="version.js"></script>
+  <script src="app.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", renderLatest);</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Terraform state and local files must never be committed (they can contain secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+*.tfvars
+!example.tfvars
+node_modules/
+.DS_Store

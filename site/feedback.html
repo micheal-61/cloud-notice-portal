@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback - Community Notice Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Community Notice Portal</h1>
+    <nav>
+      <a href="index.html" >Home</a>
+      <a href="announcements.html" >Announcements</a>
+      <a href="resources.html" >Resources</a>
+      <a href="feedback.html" class="active">Feedback</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Send feedback</h2>
+    <form id="feedback-form" novalidate>
+      <label for="fb-name">Name</label><input id="fb-name" type="text">
+      <label for="fb-email">Email</label><input id="fb-email" type="email">
+      <label for="fb-message">Message</label><textarea id="fb-message" rows="5"></textarea>
+      <button type="submit">Submit</button>
+      <p id="fb-status" role="status"></p>
+    </form>
+  </main>
+  <footer>Build: <span id="build-id">unknown</span> &middot; <span id="build-time"></span></footer>
+  <script src="version.js"></script>
+  <script src="app.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", initFeedback);</script>
+</body>
+</html>
