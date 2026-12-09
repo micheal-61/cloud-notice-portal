@@ -1,6 +1,6 @@
 /* Community Notice Portal - client-side logic (no backend required) */
 var ANNOUNCEMENTS = [
-  { id: 1, date: "2026-12-01", title: "Annual general meeting", body: "The AGM holds on 20 December at the main hall." },
+  { id: 1, date: "2026-12-01", title: "Annual general meeting (updated via CI/CD)", body: "The AGM holds on 20 December at the main hall." },
   { id: 2, date: "2026-12-04", title: "Office hours over the holidays", body: "The office closes on 24 December and reopens on 4 January." },
   { id: 3, date: "2026-12-07", title: "New membership forms", body: "Updated membership forms are now in the Resources section." }
 ];
