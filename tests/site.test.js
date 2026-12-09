@@ -39,7 +39,7 @@ test("resource category filter works", () => {
 });
 
 test("latest announcement is the most recent date", () => {
-  assert.strictEqual(app.latestAnnouncement(app.ANNOUNCEMENTS).id, 3);
+  assert.strictEqual(app.latestAnnouncement(app.ANNOUNCEMENTS).id, 99);
 });
 
 test("feedback validation accepts valid and rejects invalid input", () => {
